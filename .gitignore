@@ -1,0 +1,44 @@
+# Dependências
+node_modules/
+
+# Next.js
+web/.next/
+web/out/
+web/build/
+
+# Expo
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/ios/
+mobile/android/
+
+# Variáveis de ambiente — NUNCA commitar
+.env
+.env.local
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript
+*.tsbuildinfo
+web/next-env.d.ts
+mobile/expo-env.d.ts
+
+# Certificados e chaves
+*.pem
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision

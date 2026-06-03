@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Tailwind v4: scan explícito e preciso — evita delay na primeira requisição em dev mode.
+   Em dev, o CSS é injetado via JS (Fast Refresh); se o scan for lento, o browser
+   cacheia uma resposta vazia e o estilo só aparece após hard refresh. */
+@source "../**/*.{ts,tsx}";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans, Arial, Helvetica, sans-serif);
+}
