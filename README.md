@@ -1,5 +1,4 @@
-# Assistente Pessoal — AuthServer próprio com Zitadel
-
+# Assistente Pessoal 
 Projeto pessoal de aprendizado técnico focado em construir e consumir um **AuthServer real** (Zitadel), implementando os fluxos de AuthN e AuthZ do lado de quem **constrói e configura** — não apenas arquiteta.
 
 > **Contexto:** O autor tem expertise em CIAM/IAM como arquiteto. O objetivo aqui é ganhar experiência prática na implementação de protocolos como OAuth 2.0, OIDC e PKCE em uma stack real, de ponta a ponta.
